@@ -25,7 +25,7 @@ This dossier traces how Maalouf, through French-language historical fiction and 
 - **1991 The Gardens of Light** (*Les Jardins de lumière*, novel, on the prophet Mani).
 - **1992 The First Century after Beatrice** (*Le Premier Siècle après Béatrice*, Grasset): a forward-looking novel voicing anxiety about civilization's future.
 - **1993 The Rock of Tanios** (*Le Rocher de Tanios*, Grasset): winner of the **1993 Prix Goncourt**.
-- **1996 The Gardens of Light? no — The Levant Ladders** (*Les Échelles du Levant*, Grasset).
+- **1996 The Levant Ladders** (*Les Échelles du Levant*, Grasset).
 - **1998 In the Name of Identity** (*Les Identités meurtrières*, essay, Grasset): won the Prix européen de l'essai Charles-Veillon; discusses the fragmentation and coexistence of modern identity.
 - **2000 Balthasar's Odyssey** (*Le Périple de Baldassare*, Grasset).
 - **2001 L'Amour de loin** (opera libretto with composer Kaija Saariaho); in 2006 the libretto Adriana Mater.
